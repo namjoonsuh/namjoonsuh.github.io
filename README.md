@@ -53,7 +53,7 @@ The first command opens a local development server with drafts. The second build
 
 ## Publish
 
-[Publish Hugo](.github/workflows/publish.yml) builds changes under `_hugo/` on main. In [Pages settings](https://github.com/namjoonsuh/namjoonsuh.github.io/settings/pages), choose **GitHub Actions** as the build source to use this workflow as the only publisher. Check the [workflow runs](https://github.com/namjoonsuh/namjoonsuh.github.io/actions/workflows/publish.yml) after publishing.
+[Publish Hugo](.github/workflows/publish.yml) builds every push to main, checks the result, then deploys the generated files. Wait for [Publish Hugo](https://github.com/namjoonsuh/namjoonsuh.github.io/actions/workflows/publish.yml) to complete. If branch publishing is still enabled, its static fallback can appear briefly before the Hugo deployment finishes. To use the workflow as your only publisher, select **GitHub Actions** in [Pages settings](https://github.com/namjoonsuh/namjoonsuh.github.io/settings/pages).
 
 For branch publishing, build locally, copy the **contents** of `_hugo/public/` to the repository root, then commit the generated files along with your changes. Remove any obsolete output for renamed or deleted pages. Never copy the draft preview directory.
 
