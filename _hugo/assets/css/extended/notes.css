@@ -2,7 +2,7 @@
 @font-face{font-family:SourceSerif;font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4.woff2) format("woff2")}
 :root{
   --theme:#fff;--entry:#fff;--primary:#162039;--content:#303c50;--secondary:#586579;--accent:#2459c6;--border:#dce2eb;--pale:#f3f6fb;
-  --main-width:968px;--gap:36px;--serif:SourceSerif,Georgia,"Times New Roman",serif;--sans:Inter,system-ui,sans-serif;--header-height:82px;--footer-height:92px;
+  --main-width:1080px;--gap:36px;--serif:SourceSerif,Georgia,"Times New Roman",serif;--sans:Inter,system-ui,sans-serif;--header-height:82px;--footer-height:92px;
 }
 :root[data-theme=dark]{--theme:#131923;--entry:#1b2330;--primary:#edf2fb;--content:#d3dcec;--secondary:#a5b4ca;--accent:#93b9ff;--border:#313c4c;--pale:#1d2636}
 body,body.list{background:var(--theme);font:400 1rem/1.65 var(--sans);color:var(--content);letter-spacing:-.01em;word-break:normal;overflow-wrap:anywhere}
@@ -34,10 +34,11 @@ h1{font-size:clamp(2.5rem,5vw,3.65rem);line-height:1.12}
 h2{font-size:2rem}
 h3{font-size:1.6rem;line-height:1.24}
 p{color:var(--content)}
-.bio{display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:center;column-gap:clamp(40px,7vw,92px);padding:62px 0 55px}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:center;column-gap:50px;padding:62px 0 55px}
 .bio h1{font-size:clamp(3.25rem,5.4vw,4.25rem);letter-spacing:-.052em;line-height:1.1}
 .role{font-size:1.2rem;letter-spacing:-.02em;font-weight:500;color:var(--accent);margin:10px 0 24px}
 .intro,.background{font-size:1.078rem;line-height:1.78;letter-spacing:-.012em}
+.intro p{text-align:justify}
 .intro p+p,.background p+p{margin-top:16px}
 .intro a,.background a,.bar a,.profiles a,.page-top>a,.pivots a,.sources a,.link,.md-content a:not(.anchor),.reading a:hover,.link:hover{color:var(--accent)}
 .intro a:hover,.background a:hover,.bar a:hover,.page-top>a:hover,.pivots a:hover,.sources a:hover,.link:hover,.reading a:hover,.profiles a:hover,figcaption a:hover{text-decoration:underline;text-underline-offset:4px}
