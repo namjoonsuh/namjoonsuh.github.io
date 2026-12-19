@@ -42,15 +42,8 @@ for item in index:
     check(root/'index.html',item['url'])
 for asset in re.findall(r'url\([\'"]?(/[^\'")]+)',(root/'assets/css/stylesheet.css').read_text(encoding='utf8')):
     check(root/'index.html',asset)
-for part in ('','lectures','notes','talks','notes/reading','notes/archive'):
+for part in ('','publications','lectures','notes','talks','notes/reading','notes/archive'):
     assert root/part/'index.html' in docs
-# Keep bookmarks working without listing the retired page.
-scholar=next(link for link in docs[root/'index.html'].links if link.startswith('https://scholar.google.com/citations?user='))
-redirect=root/'publications/index.html'
-assert scholar in docs[redirect].links and f'content="0; url={scholar}"' in redirect.read_text(encoding='utf8')
-assert not any(item['url'].startswith('/publications/') for item in index)
-for name in ('sitemap.xml','index.xml'):
-    assert '/publications/' not in (root/name).read_text(encoding='utf8')
 if root.name=='public':
     for f in Path('content/notes').glob('*.md'):
         if re.search(r'(?m)^draft: true\s*$',f.read_text(encoding='utf8')):

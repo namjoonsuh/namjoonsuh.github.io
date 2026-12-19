@@ -9,8 +9,7 @@ disableKinds = ['taxonomy', 'term']
   home = ['HTML', 'RSS', 'JSON']
 [params]
   author = 'Namjoon Suh'
-  description = 'Namjoon Suh’s research and notes on generative models and statistical learning.'
-  scholarURL = 'https://scholar.google.com/citations?user=IEXogxMAAAAJ'
+  description = 'Namjoon Suh’s research, publications, and notes on generative models and statistical learning.'
   mainSections = ['notes']
   defaultTheme = 'light'
   showReadingTime = true

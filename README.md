@@ -1,6 +1,6 @@
 # Namjoon Suh
 
-[Home](https://namjoonsuh.github.io/) · [Notes](https://namjoonsuh.github.io/notes/) · [Lectures](https://namjoonsuh.github.io/lectures/) · [Talks](https://namjoonsuh.github.io/talks/)
+[Home](https://namjoonsuh.github.io/) · [Publications](https://namjoonsuh.github.io/publications/) · [Notes](https://namjoonsuh.github.io/notes/) · [Lectures](https://namjoonsuh.github.io/lectures/) · [Talks](https://namjoonsuh.github.io/talks/)
 
 The editable Hugo project lives in [`_hugo/`](_hugo/). The prebuilt pages at the repository root support GitHub Pages branch publishing.
 
@@ -36,11 +36,9 @@ This is a public repository. Keep private drafts on your own machine. Setting `d
 ## Edit existing pages
 
 - [Biography](_hugo/content/_index.md) and [homepage layout](_hugo/layouts/home.html)
-- [Reading list](_hugo/data/reading.json)
+- [Papers](_hugo/data/papers.json) and [reading list](_hugo/data/reading.json)
 - [Lectures](_hugo/data/courses.json) and [talks](_hugo/data/events.json)
 - [Styles](_hugo/assets/css/extended/notes.css)
-
-The homepage and the former `/publications/` URL point to Google Scholar. To change the profile link, edit `scholarURL` in [hugo.toml](_hugo/hugo.toml). The original [paper data](_hugo/data/papers.json) is retained for reference.
 
 ## Build
 
