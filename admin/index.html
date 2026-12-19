@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="same-origin">
+  <title>Write a note · Namjoon Suh</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/admin/editor.css">
+  <script>window.CMS_MANUAL_INIT = true</script>
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@5.6.1/dist/browser/js-yaml.umd.min.js" integrity="sha384-SlG8LbeYxLLutMkTKH5457bm4i6bDgVVaiGOgWVhH1ogywOzkZyR5N+VtUZOyKm0" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@18.4.2/lib/marked.umd.js" integrity="sha384-QvXNYvhpa+lukFijvdYPjJP+Qm5GmSdn1bMcP3nmWpGuIacZRn49EQA41RxKqYFT" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.1/dist/purify.min.js" integrity="sha384-0wW2WsM7JTc/TTsxe+kNSzU+dvZH64ADzDeTAofsegjyZ0zHFqR13c2PNlRYidAV" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/decap-cms@3.20.0/dist/decap-cms.js" integrity="sha384-HwuwUUFG7xQ+KVx/w3JXTR0f8lFB70dK+z1dLpZcbwrE2d8r6b18AxDgX4iuUl12" crossorigin="anonymous" defer></script>
+  <script src="/admin/preview.js" defer></script>
+  <script src="/admin/editor.js" defer></script>
+</head>
+<body>
+  <noscript>The editor needs JavaScript. <a href="/notes/">Return to Notes</a></noscript>
+  <main id="workspace" class="studio">
+    <header>
+      <a class="brand" href="/notes/"><img src="/mark.svg" alt="" width="36" height="36">Namjoon Suh</a>
+      <span class="crumb">Notes</span>
+      <div class="actions" id="actions" hidden>
+        <span id="local-status" role="status"></span>
+        <button type="button" id="clear">New draft</button>
+        <button type="button" id="export">Download .md</button>
+        <button type="button" class="primary" id="connect">Open in Decap</button>
+      </div>
+    </header>
+    <p id="status" role="status">Opening the editor…</p>
+    <section class="panes" id="draft" hidden>
+      <section aria-label="Local draft" class="fields">
+        <div class="pane-label"><h1>Local draft</h1><span id="words"></span></div>
+        <input type="text" id="title" aria-label="Note title" placeholder="Note title" autocomplete="off">
+        <textarea id="description" rows="2" aria-label="Summary" placeholder="One-sentence summary for the Notes page"></textarea>
+        <div class="toolbar" role="group" aria-label="Markdown shortcuts">
+          <button type="button" data-tool="heading" title="Section heading">H2</button>
+          <button type="button" data-tool="bold" title="Bold"><b>B</b></button>
+          <button type="button" data-tool="italic" title="Italic"><i>I</i></button>
+          <button type="button" data-tool="link" title="Link">Link</button>
+          <button type="button" data-tool="code" title="Code block">Code</button>
+          <button type="button" data-tool="equation" title="Display equation">∑ Math</button>
+        </div>
+        <textarea id="body" rows="16" aria-label="Article body" spellcheck="true" placeholder="Start with a question…"></textarea>
+      </section>
+      <section aria-label="Live preview" class="reading">
+        <div class="pane-label"><h2>Preview</h2><span>Only on this device</span></div>
+        <article class="note-preview" id="page">
+          <h1 id="preview-title"></h1>
+          <p class="lead" id="preview-summary"></p>
+          <div class="article" id="preview-body"></div>
+        </article>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

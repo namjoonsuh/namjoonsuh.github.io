@@ -6,6 +6,14 @@ The editable Hugo project lives in [`_hugo/`](_hugo/). The prebuilt pages at the
 
 ## Write a note
 
+[Open the Notes editor](https://namjoonsuh.github.io/admin/) and sign in to Decap Turbo with the account connected to this site. Choose **New Note** to start or select an existing note to edit. Use Markdown mode for equations. The preview uses KaTeX, and Hugo generates MathML on the published page. Publishing commits the note and its images to the public main branch.
+
+[Write a local draft](https://namjoonsuh.github.io/admin/?draft=1) to work before publishing. This saves one draft in the current browser. Download a Markdown copy for backup. **Open in Decap** transfers the text into a blank new note for review. It never publishes automatically.
+
+The CMS configuration is in [config.yml](_hugo/static/admin/config.yml). It uses the public Turbo Site ID. Keep all credentials out of the repository.
+
+## Write a note directly on GitHub
+
 In [`_hugo/content/notes/`](_hugo/content/notes/) create a Markdown file with a short URL-friendly filename, for example `a-new-note.md`. Keep `_index.md` for the notes landing page. Use this starter and change the date before publishing.
 
 ```markdown

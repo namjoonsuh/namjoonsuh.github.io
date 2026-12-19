@@ -1,7 +1,7 @@
 backend:
   name: turbo-github
   branch: main
-  repo: namjoonsuh/namjoonsuh.github.io
+  turbo_site_id: a92a249b-884f-4428-8d8f-51dccadcf844
 site_url: https://namjoonsuh.github.io
 display_url: https://namjoonsuh.github.io/notes/
 logo:

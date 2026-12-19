@@ -1,6 +1,6 @@
 {{- $items := slice -}}
 {{- range (where site.RegularPages "Section" "notes").ByDate.Reverse -}}
-{{- $items = $items | append (dict "title" .Title "kind" "Research notes" "url" .RelPermalink "text" (printf "%s %s %s" .Description (delimit .Params.tags " ") .Plain)) -}}
+{{- $items = $items | append (dict "title" .Title "kind" "Research notes" "url" .RelPermalink "text" (printf "%s %s %s" .Description (delimit (.Params.tags | default slice) " ") .Plain)) -}}
 {{- end -}}
 {{- range hugo.Data.papers -}}
 {{- $items = $items | append (dict "title" .title "kind" "Publications" "url" (printf "/publications/#%s" .id) "text" (printf "%s %s" .authors .venue)) -}}

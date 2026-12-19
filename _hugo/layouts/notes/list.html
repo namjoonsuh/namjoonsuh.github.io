@@ -2,7 +2,7 @@
 {{ $posts := .RegularPages.ByDate.Reverse }}
 <div class="page-top notes-head">
 <div><h1>Research notes</h1><p>{{ .Description }}</p>
-<nav class="pivots">{{ if $posts }}<a href="/notes/archive/">Archive</a>{{ end }}<a href="/notes/reading/">Reading list</a><a class="feed" href="/notes/index.xml">{{ partial "icon.html" "rss" }} RSS</a></nav></div>
+<nav class="pivots">{{ if $posts }}<a href="/notes/archive/">Archive</a>{{ end }}<a href="/notes/reading/">Reading list</a><a class="feed" href="/notes/index.xml">{{ partial "icon.html" "rss" }} RSS</a><a id="new-note" href="/admin/" hidden>+ New Post</a></nav></div>
 <img src="/art/flow.svg" alt="" width="340" height="178">
 </div>
 {{ if $posts }}

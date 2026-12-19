@@ -14,6 +14,18 @@
   }
   menu.onclick = () => openMenu(!nav.classList.contains('open'));
   document.addEventListener('click', e => { if (!e.target.closest('.mast')) openMenu(false); });
+  // A convenience link for a browser that has opened a note in Decap.
+  // All write permissions are enforced by Turbo and GitHub.
+  const newNote = $('#new-note');
+  if (newNote) {
+    newNote.href = "/admin/#/collections/notes/new";
+    const showEditorLink = () => {
+      try { newNote.hidden = localStorage.getItem('notes:editor-used') !== 'yes'; } catch {}
+    };
+    showEditorLink();
+    window.addEventListener('pageshow',showEditorLink);
+    window.addEventListener('storage',showEditorLink);
+  }
   const topic = $('#topic');
   if (topic) {
     const filter = () => {
