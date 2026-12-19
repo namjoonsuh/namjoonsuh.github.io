@@ -1,11 +1,14 @@
-{{ define "main" }}
-<div class="page-top"><h1>Publications</h1></div>
-<nav class="pivots" aria-label="Types of publications">{{ range hugo.Data.groups }}<a href="#{{ .id }}">{{ .short }}</a>{{ end }}</nav>
-{{ range hugo.Data.groups }}
-<section class="cluster" id="{{ .id }}">
-<h2>{{ .name }}</h2>
-{{ range where hugo.Data.papers "group" .id }}{{ partial "paper.html" . }}{{ end }}
-{{ if eq .id "journals" }}<small>* Joint first authors &nbsp;·&nbsp; ** Corresponding author</small>{{ end }}
-</section>
-{{ end }}
-{{ end }}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }} on Google Scholar</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ site.Params.scholarURL }}">
+  <meta http-equiv="refresh" content="0; url={{ site.Params.scholarURL }}">
+</head>
+<body>
+  <p><a href="{{ site.Params.scholarURL }}">View {{ site.Title }}’s papers on Google Scholar</a></p>
+</body>
+</html>

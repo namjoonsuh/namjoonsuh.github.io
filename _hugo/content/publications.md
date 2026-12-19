@@ -1,5 +1,8 @@
 ---
-title: Publications
+title: Google Scholar
 layout: publications
-description: Research papers, preprints, and technical reports.
+build:
+  list: never
+sitemap:
+  disable: true
 ---

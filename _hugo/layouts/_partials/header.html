@@ -4,7 +4,7 @@
     <a class="identity" href="/"><img src="/mark.svg" width="37" height="37" alt="">Namjoon Suh</a>
     <nav aria-label="Main" id="navigation">
       {{- $here := .RelPermalink }}
-      {{- range slice "Home" "Publications" "Notes" "Lectures" "Talks" }}
+      {{- range slice "Home" "Notes" "Lectures" "Talks" }}
         {{- $url := cond (eq . "Home") "/" (printf "/%s/" (lower .)) }}
         {{- $active := or (eq $here $url) (and (ne $url "/") (hasPrefix $here $url)) }}
         <a href="{{ $url }}" {{ if $active }}aria-current="{{ cond (eq $here $url) "page" "location" }}"{{ end }}>{{ . }}</a>
