@@ -1,0 +1,20 @@
+<a href="#main-content" class="jump">Skip to content</a>
+<header class="mast">
+  <div class="shell mast-inner">
+    <a class="identity" href="/"><img src="/mark.svg" width="37" height="37" alt="">Namjoon Suh</a>
+    <nav aria-label="Main" id="navigation">
+      {{- $here := .RelPermalink }}
+      {{- range slice "Home" "Publications" "Notes" "Lectures" "Talks" }}
+        {{- $url := cond (eq . "Home") "/" (printf "/%s/" (lower .)) }}
+        {{- $active := or (eq $here $url) (and (ne $url "/") (hasPrefix $here $url)) }}
+        <a href="{{ $url }}" {{ if $active }}aria-current="{{ cond (eq $here $url) "page" "location" }}"{{ end }}>{{ . }}</a>
+      {{ end }}
+    </nav>
+    <div class="tools">
+      <button type="button" id="find" aria-label="Search this site" title="Search (/)">{{ partial "icon.html" "search" }}</button>
+      <button type="button" id="theme-toggle" aria-label="Toggle dark mode" title="Switch color theme">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>
+      <button type="button" id="mobile-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation">{{ partial "icon.html" "menu" }}</button>
+    </div>
+  </div>
+</header>
+<div id="main-content" tabindex="-1"></div>

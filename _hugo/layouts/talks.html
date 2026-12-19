@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="page-top"><h1>Talks</h1></div>
+{{ range hugo.Data.events }}
+<div class="record"><time>{{ .date }}</time><div>{{ if .url }}<a class="link" href="{{ .url }}">{{ .name }}</a>{{ else }}<strong>{{ .name }}</strong>{{ end }}<p>{{ .info }}</p></div></div>
+{{ end }}
+{{ end }}

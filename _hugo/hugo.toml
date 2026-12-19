@@ -1,0 +1,42 @@
+baseURL = 'https://namjoonsuh.github.io/'
+timeZone = "America/Los_Angeles"
+locale = 'en-us'
+title = 'Namjoon Suh'
+theme = 'PaperMod'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+[params]
+  author = 'Namjoon Suh'
+  description = 'Namjoon Suh’s research, publications, and notes on generative models and statistical learning.'
+  mainSections = ['notes']
+  defaultTheme = 'light'
+  showReadingTime = true
+  showBreadCrumbs = true
+  showCodeCopyButtons = true
+  useHugoToc = true
+  showToc = true
+  tocOpen = false
+  disableScrollToTop = true
+  dateFormat = 'January 2, 2006'
+  [params.assets]
+    disableFingerprinting = true
+    favicon = '/mark.svg'
+    favicon16x16 = '/mark.svg'
+    favicon32x32 = '/mark.svg'
+    apple_touch_icon = '/mark.svg'
+    safari_pinned_tab = '/mark.svg'
+    theme_color = '#ffffff'
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [['\[','\]'], ['$$','$$']]
+      inline = [['\(','\)'], ['$','$']]
+

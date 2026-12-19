@@ -1,0 +1,22 @@
+[
+  {
+    "id": "journals",
+    "short": "Journals",
+    "name": "Journal publications"
+  },
+  {
+    "id": "preprints",
+    "short": "Preprints",
+    "name": "Preprints and manuscripts"
+  },
+  {
+    "id": "conferences",
+    "short": "Conferences",
+    "name": "Peer-reviewed conference papers"
+  },
+  {
+    "id": "reports",
+    "short": "Reports",
+    "name": "Thesis and technical reports"
+  }
+]

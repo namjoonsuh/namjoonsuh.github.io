@@ -1,0 +1,5 @@
+<article class="paper" id="{{ .id }}">
+<h3><a href="{{ (index .links 0).url }}">{{ .title }}</a></h3>
+<p>{{ range $i, $s := split .authors "Namjoon Suh" }}{{ if $i }}<strong>Namjoon Suh</strong>{{ end }}{{ $s }}{{ end }}</p>
+<div class="sources"><span>{{ .venue }}</span>{{ range .links }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</div>
+</article>

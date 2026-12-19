@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="page-top"><h1>Lectures</h1><p>{{ .Description }}</p></div>
+{{ range hugo.Data.courses }}
+<article class="entry"><a class="story" href="{{ .url }}"><img src="/art/{{ .art }}.svg" width="184" height="116" alt="">
+<div><div class="stamp">{{ .term }}</div><h3>{{ .title }}</h3><p>{{ .label }}</p></div></a></article>
+{{ end }}
+{{ end }}

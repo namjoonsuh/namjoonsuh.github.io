@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="page-top"><h1>Publications</h1></div>
+<nav class="pivots" aria-label="Types of publications">{{ range hugo.Data.groups }}<a href="#{{ .id }}">{{ .short }}</a>{{ end }}</nav>
+{{ range hugo.Data.groups }}
+<section class="cluster" id="{{ .id }}">
+<h2>{{ .name }}</h2>
+{{ range where hugo.Data.papers "group" .id }}{{ partial "paper.html" . }}{{ end }}
+{{ if eq .id "journals" }}<small>* Joint first authors &nbsp;·&nbsp; ** Corresponding author</small>{{ end }}
+</section>
+{{ end }}
+{{ end }}

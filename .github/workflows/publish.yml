@@ -1,0 +1,40 @@
+name: Publish Hugo
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_hugo/**'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Generate and check the public site
+        run: python3 _hugo/scripts/build.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _hugo/public
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Deploy to Pages
+        id: publish
+        uses: actions/deploy-pages@v5

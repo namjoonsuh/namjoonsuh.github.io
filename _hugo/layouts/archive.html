@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="page-top"><a href="/notes/">Research notes</a><h1>Archive</h1></div>
+{{ $pages := where site.RegularPages "Section" "notes" }}
+{{ range $pages.GroupByDate "2006" }}
+<div class="bar"><h2>{{ .Key }}</h2></div>
+{{ range .Pages.ByDate.Reverse }}<a class="record" href="{{ .RelPermalink }}"><time>{{ .Date.Format "Jan 02" }}</time><strong>{{ .Title }}</strong></a>{{ end }}
+{{ else }}<p>See the <a class="link" href="/notes/reading/">reading list</a> for papers, lectures, and notebooks.</p>{{ end }}
+{{ end }}

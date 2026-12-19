@@ -1,0 +1,19 @@
+{{- $items := slice -}}
+{{- range (where site.RegularPages "Section" "notes").ByDate.Reverse -}}
+{{- $items = $items | append (dict "title" .Title "kind" "Research notes" "url" .RelPermalink "text" (printf "%s %s %s" .Description (delimit .Params.tags " ") .Plain)) -}}
+{{- end -}}
+{{- range hugo.Data.papers -}}
+{{- $items = $items | append (dict "title" .title "kind" "Publications" "url" (printf "/publications/#%s" .id) "text" (printf "%s %s" .authors .venue)) -}}
+{{- end -}}
+{{- range hugo.Data.courses -}}
+{{- $items = $items | append (dict "title" .title "kind" "Lectures" "url" .url "text" .term) -}}
+{{- end -}}
+{{- range hugo.Data.events -}}
+{{- $items = $items | append (dict "title" .name "kind" "Talks" "url" (default "/talks/" .url) "text" (printf "%s %s" .date .info)) -}}
+{{- end -}}
+{{- range hugo.Data.reading -}}
+{{- $group := .title -}}
+{{- range .items -}}{{- range . -}}
+{{- $items = $items | append (dict "title" .label "kind" (printf "Reading list · %s" $group) "url" .url "text" "") -}}
+{{- end -}}{{- end -}}{{- end -}}
+{{- $items | jsonify -}}

@@ -1,0 +1,6 @@
+<article class="entry" data-tags="{{ delimit .Params.tags "|" }}">
+<a class="story" href="{{ .RelPermalink }}">
+<img alt="" width="184" height="116" src="/art/{{ .Params.art | default "wave" }}.svg">
+<div><div class="stamp">{{ if .Draft }}<span>Draft</span> · {{ end }}{{ .Date.Format "Jan 2, 2006" }} &nbsp;·&nbsp; {{ .ReadingTime }} min read</div>
+<h3>{{ .Title }}</h3><p>{{ .Description }}</p></div>
+</a></article>

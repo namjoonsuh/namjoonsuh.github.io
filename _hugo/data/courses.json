@@ -1,0 +1,16 @@
+[
+  {
+    "title": "STAT 100A — Introduction to Probability",
+    "term": "UCLA · Winter 2024",
+    "url": "https://namjoon-stat100a.namjoon.chatgpt.site/",
+    "label": "Lecture notes and course materials",
+    "art": "density"
+  },
+  {
+    "title": "CS 336 — Language Modeling From Scratch",
+    "term": "Self-study · Language models",
+    "url": "https://namjoon-cs336-notes.namjoon.chatgpt.site/",
+    "label": "Notes on building language models",
+    "art": "attention"
+  }
+]

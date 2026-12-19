@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="page-top"><a href="/notes/">Research notes</a><h1>Reading list</h1><p>{{ .Description }}</p></div>
+<nav class="pivots" aria-label="Reading topics">{{ range hugo.Data.reading }}<a href="#{{ .id }}">{{ .short }}</a>{{ end }}</nav>
+{{ range hugo.Data.reading }}
+<section class="cluster" id="{{ .id }}"><h2>{{ .title }}</h2>
+<ul class="reading">{{ range .items }}
+<li>{{ range $i,$v := . }}{{ if $i }}<span> · </span>{{ end }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</li>
+{{ end }}</ul></section>
+{{ end }}
+{{ end }}

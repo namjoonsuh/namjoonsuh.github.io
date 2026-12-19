@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ $posts := .RegularPages.ByDate.Reverse }}
+<div class="page-top notes-head">
+<div><h1>Research notes</h1><p>{{ .Description }}</p>
+<nav class="pivots">{{ if $posts }}<a href="/notes/archive/">Archive</a>{{ end }}<a href="/notes/reading/">Reading list</a><a class="feed" href="/notes/index.xml">{{ partial "icon.html" "rss" }} RSS</a></nav></div>
+<img src="/art/flow.svg" alt="" width="340" height="178">
+</div>
+{{ if $posts }}
+<div class="bar"><h2>Latest notes</h2>
+<label class="topics"><select id="topic" aria-label="Filter notes by topic">
+<option value="">All topics</option>
+{{ $tags := slice }}{{ range $posts }}{{ range .Params.tags }}{{ $tags = $tags | append . }}{{ end }}{{ end }}
+{{ range $tags | uniq | sort }}<option>{{ . }}</option>{{ end }}</select></label></div>
+{{ range $posts }}{{ partial "entry.html" . }}{{ end }}
+{{ if gt (len hugo.Data.reading) 0 }}
+<div class="bar"><h2>Reading list</h2><a href="/notes/reading/">All resources</a></div>
+{{ range first 2 hugo.Data.reading }}{{ partial "shelf.html" . }}{{ end }}{{ end }}
+{{ else }}
+<div class="bar"><h2>Reading by topic</h2><a href="/notes/reading/">All resources</a></div>
+{{ range hugo.Data.reading }}{{ partial "shelf.html" . }}{{ end }}
+{{ end }}
+{{ end }}

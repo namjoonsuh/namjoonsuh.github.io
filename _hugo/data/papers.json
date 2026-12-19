@@ -1,0 +1,312 @@
+[
+  {
+    "group": "journals",
+    "id": "timeautodiff",
+    "title": "TimeAutoDiff: A unified framework for generation, imputation, forecasting, and time-varying metadata conditioning of heterogeneous time series tabular data",
+    "authors": "Namjoon Suh, Yuning Yang, Din-Yin Hsieh, Qitong Luan, Shirong Xu, Shixiang Zhu, Guang Cheng",
+    "venue": "TMLR (2025)",
+    "featured": true,
+    "links": [
+      {
+        "url": "https://openreview.net/forum?id=bkUd1Dg46c",
+        "label": "Journal"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2406.16028",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://github.com/namjoonsuh/TimeAutoDiff/tree/main?tab=readme-ov-file",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "on-excess-risk-convergence-rates-of-neural-ne",
+    "title": "On Excess Risk Convergence Rates of Neural Network Classifiers",
+    "authors": "Hyunouk Ko, Namjoon Suh, Xiaoming Huo",
+    "venue": "IEEE Transactions on Information Theory (2025)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://arxiv.org/pdf/2309.15075.pdf",
+        "label": "arXiv"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "fused-lassonet-sequential-feature-selection-f",
+    "title": "Fused LassoNet: Sequential Feature Selection for Spectral Data with Neural Networks",
+    "authors": "Chaeyun Yeo, Namjoon Suh**, Younghoon Kim",
+    "venue": "Chemometrics and Intelligent Laboratory Systems (2024)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0169743924002557",
+        "label": "Journal"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "statistical-theory",
+    "title": "A Survey on Statistical Theory of Deep Learning: Approximation, Training Dynamics, and Generative Models",
+    "authors": "Namjoon Suh, Guang Cheng",
+    "venue": "Annual Review of Statistics and Its Application · 2025 (online 2024)",
+    "featured": true,
+    "links": [
+      {
+        "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-040522-013920",
+        "label": "Journal"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2401.07187.pdf",
+        "label": "arXiv"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "high-dimensional-multivariate-linear-regressi",
+    "title": "High-Dimensional Multivariate Linear Regression with Weighted Nuclear Norm Regularization",
+    "authors": "Namjoon Suh, Li-Hsiang Lin, Xiaoming Huo",
+    "venue": "Journal of Computational and Graphical Statistics (2024)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://www.tandfonline.com/doi/full/10.1080/10618600.2024.2331020",
+        "label": "Journal"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1uphstwy1yyLBdCs3xesqdNY9QIPl6G6_/view?usp=sharing",
+        "label": "PDF"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1IfL_1o59XEdnyK4ToOHWMNtkzxj0tTDI/view?usp=sharing",
+        "label": "Supplement"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "asymptotic-theory-of-l1-regularized-pde-ident",
+    "title": "Asymptotic theory of L1-regularized PDE identification from single noisy trajectory",
+    "authors": "Yuchen He*, Namjoon Suh* **, Xiaoming Huo, Sung Ha Kang, Yajun Mei",
+    "venue": "SIAM/ASA Journal on Uncertainty Quantification, 10(3) · 2022",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://doi.org/10.1137/21M1398884",
+        "label": "Journal"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Oz1j5epL7rDrvAtD1fAIw5D5cOLxsGrj/view?usp=sharing",
+        "label": "PDF"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1eum1XEcclA3fvIrpLXXGxLsOzax8nwrf/view?usp=sharing",
+        "label": "Supplement"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1PEKvQgiaLSd9a9C5A-qlFj17ug4LXbO3/view?usp=sharing",
+        "label": "Slides"
+      }
+    ]
+  },
+  {
+    "group": "journals",
+    "id": "a-network-model-that-combines-latent-factors",
+    "title": "A network model that combines latent factors and sparse graphs",
+    "authors": "Namjoon Suh, Xiaoming Huo, Eric Heim, Lee Seversky",
+    "venue": "Statistical Analysis and Data Mining · 2021, 97–115",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/sam.11492",
+        "label": "Journal"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1LI7wyzqrQ1zGMGYJ2KTIU17ojUFVsZ-e/view?usp=sharing",
+        "label": "PDF"
+      },
+      {
+        "url": "https://github.com/namjoonsuh/Network-CFSG",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "group": "preprints",
+    "id": "approximation-of-rkhs-functionals-by-neural-n",
+    "title": "Approximation of RKHS functionals by neural networks",
+    "authors": "Tian-Yi Zhou, Namjoon Suh, Guang Cheng, Xiaoming Huo",
+    "venue": "Submitted to JMLR",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://arxiv.org/pdf/2403.12187.pdf",
+        "label": "arXiv"
+      }
+    ]
+  },
+  {
+    "group": "preprints",
+    "id": "benefits-of-transformer-in-context-learning-i",
+    "title": "Benefits of Transformer: In-context Learning in Linear Regression Tasks with Unstructured Data",
+    "authors": "Yue Xing, Xiaofeng Lin, Namjoon Suh, Qifan Song, Guang Cheng",
+    "venue": "Submitted",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://arxiv.org/pdf/2402.00743v1.pdf",
+        "label": "arXiv"
+      }
+    ]
+  },
+  {
+    "group": "preprints",
+    "id": "pike",
+    "title": "PIKE: Evidence-guided retrieval for Email Question Answering",
+    "authors": "Namjoon Suh, Ritam Dutt, Viv Lai, et al",
+    "venue": "Unpublished work",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://drive.google.com/file/d/1qsJ1MTe_A87Nzlj9d5BvkGxS-d_jDDOx/view?usp=sharing",
+        "label": "PDF"
+      }
+    ]
+  },
+  {
+    "group": "conferences",
+    "id": "autodiff",
+    "title": "AutoDiff: combining Auto-encoder and Diffusion model for tabular data synthesizing",
+    "authors": "Namjoon Suh, Xiaofeng Lin, Din-Yin Hsieh, Mehrdad Honarkhah, Guang Cheng",
+    "venue": "NeurIPS 2023 · SyntheticData4ML workshop",
+    "featured": true,
+    "links": [
+      {
+        "url": "https://openreview.net/forum?id=XhxOCXlXSh",
+        "label": "Paper"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2310.15479.pdf",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://docs.google.com/presentation/d/1-u79z24Uf77M1c8MIF0ounyziqCHA9As/edit#slide=id.p1",
+        "label": "Slides"
+      },
+      {
+        "url": "https://github.com/UCLA-Trustworthy-AI-Lab/AutoDiffusion",
+        "label": "Original code"
+      },
+      {
+        "url": "https://github.com/namjoonsuh/AutoDiffusion/tree/main",
+        "label": "Code"
+      },
+      {
+        "url": "https://www.syntheticdata4ml.vanderschaar-lab.com/",
+        "label": "Workshop"
+      }
+    ]
+  },
+  {
+    "group": "conferences",
+    "id": "approximation-and-non-parametric-estimation-o",
+    "title": "Approximation and non-parametric estimation of functions over high-dimensional sphere via deep ReLU network",
+    "authors": "Namjoon Suh, Tian-Yi Zhou, Xiaoming Huo",
+    "venue": "ICLR (2023)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://openreview.net/forum?id=r90KYcuB7JS",
+        "label": "Paper"
+      },
+      {
+        "url": "https://iclr.cc/media/iclr-2023/Slides/11575.pdf",
+        "label": "Slides"
+      },
+      {
+        "url": "https://iclr.cc/virtual/2023/poster/11575",
+        "label": "Video"
+      }
+    ]
+  },
+  {
+    "group": "conferences",
+    "id": "a-non-parametric-regression-viewpoint-general",
+    "title": "A non-parametric regression viewpoint: Generalization of overparametrized deep ReLU network under noisy observations",
+    "authors": "Namjoon Suh, Hyunouk Ko, Xiaoming Huo",
+    "venue": "ICLR (2022)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://openreview.net/forum?id=bZJbzaj_IlP",
+        "label": "Paper"
+      },
+      {
+        "url": "https://drive.google.com/file/d/15zuaHOHmYVklZNyWeeRu9COri0IBLMBD/view?usp=share_link",
+        "label": "Slides"
+      }
+    ]
+  },
+  {
+    "group": "conferences",
+    "id": "adaptive-online-monitoring-of-ising-model",
+    "title": "Adaptive online monitoring of Ising model",
+    "authors": "Namjoon Suh, Ruizhi Zhang, Yajun Mei",
+    "venue": "Allerton (2019)",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://ieeexplore.ieee.org/document/8919824",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "group": "reports",
+    "id": "statistical-viewpoints-on-network-model-pde-i",
+    "title": "Statistical viewpoints on network model, PDE Identification, low-rank matrix estimation and deep learning",
+    "authors": "Namjoon Suh",
+    "venue": "Ph.D. thesis, Georgia Tech · November 18, 2022",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://hdl.handle.net/1853/70140",
+        "label": "Report"
+      }
+    ]
+  },
+  {
+    "group": "reports",
+    "id": "non-parametric-estimation-via-neural-network",
+    "title": "Non-parametric estimation via neural network",
+    "authors": "Namjoon Suh",
+    "venue": "Qualification exam report · 2020",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://drive.google.com/file/d/1Ugzive3xZqkdG_POljCw0uyJA3CgOX8o/view?usp=sharing",
+        "label": "Report"
+      }
+    ]
+  },
+  {
+    "group": "reports",
+    "id": "review-on-parameter-estimation-of-hmrf",
+    "title": "Review on parameter estimation of HMRF",
+    "authors": "Namjoon Suh",
+    "venue": "Technical report · 2017",
+    "featured": false,
+    "links": [
+      {
+        "url": "https://arxiv.org/ftp/arxiv/papers/1711/1711.07561.pdf",
+        "label": "arXiv"
+      }
+    ]
+  }
+]
