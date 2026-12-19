@@ -1,0 +1,45 @@
+backend:
+  name: turbo-github
+  branch: main
+  repo: namjoonsuh/namjoonsuh.github.io
+site_url: https://namjoonsuh.github.io
+display_url: https://namjoonsuh.github.io/notes/
+logo:
+  src: /mark.svg
+  show_in_header: true
+publish_mode: simple
+media_folder: _hugo/static/uploads/notes
+public_folder: /uploads/notes
+slug:
+  encoding: unicode
+  clean_accents: false
+collections:
+  - name: notes
+    label: Notes
+    label_singular: Note
+    folder: _hugo/content/notes
+    extension: md
+    format: frontmatter
+    create: true
+    delete: false
+    slug: "{{slug}}"
+    preview_path: "notes/{{slug}}/"
+    # Hide the section's _index.md and keep unpublished drafts out of this public repository.
+    filter: {field: draft, value: false}
+    description: "Publishing writes to the public website repository. Keep unfinished work on your device."
+    fields:
+      - {name: title, label: Title, widget: string}
+      - {name: date, label: Date, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD}
+      - {name: draft, label: Draft, widget: hidden, default: false}
+      - {name: description, label: Summary, widget: text, required: false, hint: "A short introduction for the Notes list."}
+      - {name: tags, label: Topics, widget: list, required: false, default: [], hint: "Separate topics with commas."}
+      - name: art
+        label: Illustration
+        widget: select
+        default: wave
+        options: [wave, paths, attention, contour, density]
+      - name: body
+        label: Article
+        widget: markdown
+        modes: [raw, rich_text]
+        hint: 'For equations, use Markdown mode. Use $x$ inline or $$ on separate lines around a display equation.'
