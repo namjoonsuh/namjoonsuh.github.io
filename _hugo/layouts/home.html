@@ -12,21 +12,6 @@
   <figure><img src="/cabazon.jpg" width="1023" height="1440" alt="Namjoon Suh at Cabazon Dinosaurs in California beside a towering dinosaur in a Santa suit.">
   <figcaption>Cabazon Dinosaurs · Nov 24, 2023<br>Photo by <a href="https://sites.google.com/view/rebeccasujin/home">Sujin R. Lee</a></figcaption></figure>
 </section>
-{{ $posts := (where site.RegularPages "Section" "notes").ByDate.Reverse }}
-{{ if $posts }}
-<section>
- <div class="bar"><h2>Recent notes</h2><a href="/notes/">All notes</a></div>
- {{ range first 3 $posts }}{{ partial "entry.html" . }}{{ end }}
-</section>
-{{ end }}
-<section>
-  <div class="bar"><h2>Selected publications</h2><a href="/publications/">All publications</a></div>
-  {{ range where hugo.Data.papers "featured" true }}{{ partial "paper.html" . }}{{ end }}
-</section>
-{{ if not $posts }}
-<section><div class="bar"><h2>Research notes</h2><a href="/notes/">All topics</a></div>
-{{ range first 3 hugo.Data.reading }}{{ partial "shelf.html" . }}{{ end }}</section>
-{{ end }}
 <section class="background">
  <div class="bar"><h2>Background</h2></div>
  <p>In December 2022, I completed my Ph.D. at Georgia Tech’s <a href="https://www.isye.gatech.edu/">H. Milton Stewart School of Industrial &amp; Systems Engineering</a>. My advisors were <a href="https://pwp.gatech.edu/xiaoming-huo/">Xiaoming Huo</a> and <a href="https://sites.gatech.edu/yajun-mei/">Yajun Mei</a>. I spent the summer of 2022 with the Amazon Air Science team.</p>
